@@ -1,13 +1,11 @@
 public class OOPSBannerApp {
-    public static void main(string[] args) {
-        System.out.println("   ***   " +"   ***   "+"******   "+"   *****  ");
-        System.out.println(" **   ** " +" **   ** "+"**    ** "+" **       ");
-        system.out.println("**     **" +"**     **"+"**     **"+"**        ");
-        system.out.println("**     **" +"**     **"+"**    ** "+" **       ");
-        system.out.println("**     **" +"**     **"+"******   "+"   ***    ");
-        system.out.println("**     **" +"**     **"+"**       "+"      **  ");
-        system.out.println("**     **" +"**     **"+"**       "+"        **");
-        system.out.println(" **   ** " +" **   ** "+"**       "+"       ** ");
-        system.out.println("   ***   " +"   ***   "+"**       "+"  *****   ");    
-        }
+    public static void main(String[] args) {
+        System.out.println(String.join("", "   ***   " , "   ***   " , "*******  " , " *****  "));
+        System.out.println(String.join("", " **   ** " , " **   ** " , "**     **" , "*     * "));
+        System.out.println(String.join("", "**     **" , "**     **" , "**     **" , "*       "));
+        System.out.println(String.join("", "**     **" , "**     **" , "*******  " , " *****  "));
+        System.out.println(String.join("", "**     **" , "**     **" , "**       " , "      * "));
+        System.out.println(String.join("", " **   ** " , " **   ** " , "**       " , "*     * "));
+        System.out.println(String.join("", "   ***   " , "   ***   " , "**       " , " *****  "));
+    }
 }
